@@ -5,6 +5,7 @@ local input = require('main.snacks.input')
 local notifier = require('main.snacks.notifier')
 local picker = require('main.snacks.picker');
 local terminal = require('main.snacks.terminal');
+local statuscolumn = require('main.snacks.statuscolumn');
 
 require("snacks").setup({
     dashboard = dashboard,
@@ -13,5 +14,6 @@ require("snacks").setup({
     input = input,
     notifier = notifier,
     picker = picker,
+    statuscolumn = statuscolumn,
     terminal = terminal,
 })

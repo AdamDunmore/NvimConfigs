@@ -26,6 +26,10 @@ wk.add({ "<leader>wv", "<cmd>vsplit<cr>", desc = "Split Vertically" })
 wk.add({ "<leader>wh", "<cmd>split<cr>", desc = "Split Horizontally" })
 wk.add({ "<leader>wx", "<cmd>q<cr>", desc = "Close Window" })
 
+-- Comment
+wk.add({ "<leader>c", group = "Comment" })
+wk.add({ "<leader>cc", "<cmd>CommentToggle<CR>", desc = "Toggle Comment" })
+
 -- Alt
 wk.add({ "<A>", group = "Window Managment" })
 vim.api.nvim_set_keymap( --Left

@@ -69,6 +69,8 @@ in
             nvim-comment
             sidekick-nvim
             minuet-ai-nvim
+            gitsigns-nvim
+
 
             # Notes
             render-markdown-nvim
