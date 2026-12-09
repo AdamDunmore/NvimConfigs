@@ -28,7 +28,7 @@ wk.add({ "<leader>wx", "<cmd>q<cr>", desc = "Close Window" })
 
 -- Comment
 wk.add({ "<leader>c", group = "Comment" })
-wk.add({ "<leader>cc", "<cmd>CommentToggle<CR>", desc = "Toggle Comment" })
+wk.add({ "<leader>cc", "<cmd>CommentToggle<CR>", desc = "Toggle Comment", mode = { "n", "v" } })
 
 -- Alt
 wk.add({ "<A>", group = "Window Managment" })
